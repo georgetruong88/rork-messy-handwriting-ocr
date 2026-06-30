@@ -1,10 +1,15 @@
 {
+  "$schema": "https://rork.com/schema/rork.json",
   "apps": [
     {
       "name": "ScribbleScan",
       "path": "android-scribblescan",
       "framework": "kotlin"
+    },
+    {
+      "name": "ScribbleScan Download",
+      "path": "web-apk",
+      "framework": "web"
     }
-  ],
-  "$schema": "https://rork.com/schema/rork.json"
+  ]
 }
