@@ -107,7 +107,6 @@ class OcrService {
                     putJsonArray("content") {
                         addJsonObject {
                             put("type", "text")
-                            put("content", userPrompt(language))
                             put("text", userPrompt(language))
                         }
                         addJsonObject {
