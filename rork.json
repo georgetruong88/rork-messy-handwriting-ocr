@@ -1,0 +1,10 @@
+{
+  "apps": [
+    {
+      "name": "ScribbleScan",
+      "path": "android-scribblescan",
+      "framework": "kotlin"
+    }
+  ],
+  "$schema": "https://rork.com/schema/rork.json"
+}
